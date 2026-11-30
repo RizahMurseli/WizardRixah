@@ -1,0 +1,12 @@
+Copyright (c) 2026 Rizah Murseli. All rights reserved.
+
+Applies only to original Urban Observatory / Urban Atlas software, analytical implementations and original interface design authored by Rizah Murseli. It does not claim ownership of third-party libraries, datasets, geographic facts, base maps or other authors' contributions.
+
+Permission is granted to access the publicly hosted application for its intended interactive use. No additional permission to copy, modify, redistribute, sublicense or republish the original software or analytical implementation is granted without prior written permission from the rights holder, except as permitted by applicable law or other binding terms.
+
+Third-party components and datasets remain subject to their respective licenses and attribution requirements. This notice does not revoke previously granted rights or override applicable law or third-party licenses.
+
+Koncepti, analiza dhe zhvillimi / Concept, analysis and development:
+Rizah Murseli · 2026.
+
+Të gjitha të drejtat mbi kodin origjinal urban dhe dizajnin origjinal janë të rezervuara. Përdorimi i faqes publike lejohet për funksionet e saj interaktive; ky njoftim nuk jep leje shtesë për ripublikimin e kodit ose të algoritmeve. Të dhënat dhe bibliotekat e palëve të treta ruajnë licencat e tyre.
